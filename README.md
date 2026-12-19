@@ -94,6 +94,18 @@ All of the code is private. These numbers come from the GitHub API (read-only) o
 10. Replace the browser's native confirm() with an accessible dialog across the whole app — `toreply-me` #8
 11. Service invoices: retry with backoff, reconciliation with the city, and a final outcome reported — `fiscal-worker` #4
 
+## Screenshots from the private repositories
+
+Taken from GitHub while signed in. Customer names and prices are masked (▇▇▇).
+
+**Contributions of my account in the last year (toreply.me and my other private repositories)**
+
+![Contributions of my account in the last year (toreply.me and my other private repositories)](images/contributions-2026.png)
+
+**299 merged pull requests in the main app (customer names masked)**
+
+![299 merged pull requests in the main app (customer names masked)](images/pull-requests.png)
+
 ## Stack
 
 Next.js 16 · React 19 · TypeScript · Radix · Recharts · Zod · n8n · PostgreSQL · Supabase · WebSocket/SSE · Go · C#/.NET 8 · Node.js · Python · Docker · Cloudflare R2 · Evolution API (WhatsApp) · MercadoPago · DeepInfra · Claude · Jev (TypeSafe) · DeepSeek · Qwen · Whisper · Claude Code
