@@ -98,10 +98,6 @@ All of the code is private. These numbers come from the GitHub API (read-only) o
 
 Next.js 16 · React 19 · TypeScript · Radix · Recharts · Zod · n8n · PostgreSQL · Supabase · WebSocket/SSE · Go · C#/.NET 8 · Node.js · Python · Docker · Cloudflare R2 · Evolution API (WhatsApp) · MercadoPago · DeepInfra · Claude · Jev (TypeSafe) · DeepSeek · Qwen · Whisper · Claude Code
 
-## Screenshots
-
-Screenshots from the private repositories are being added.
-
 ---
 
 Code is private; this repository documents the product and my work on it. — Paulo Lebtag · [paulo.lebtag.com](https://paulo.lebtag.com) · [linkedin.com/in/paulolebtag](https://linkedin.com/in/paulolebtag)
